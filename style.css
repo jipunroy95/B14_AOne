@@ -160,3 +160,148 @@ nav {
   color: #575757;
   line-height: 14px;
 }
+
+/*====================================
+        Pricing Section
+=====================================*/
+
+.pricing {
+  padding: 100px 0;
+  background: #ffffff;
+}
+
+/* Heading */
+
+.pricing-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.pricing-heading h2 {
+  font-size: 56px;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 15px;
+}
+
+.pricing-heading p {
+  font-size: 18px;
+  color: #777;
+}
+/*  Pricing Cards */
+
+.pricing-container {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+.pricing-card {
+  width: 350px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 28px;
+  transition: 0.3s;
+}
+
+.featured small,
+.featured li,
+.featured .plan-name {
+  color: #93c5fd;
+}
+.plan-name {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #888;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+.featured hr {
+  border-color: #888888;
+}
+
+.featured {
+  background: #0d1b2a;
+  color: white;
+}
+.pricing-card h3 {
+  font-size: 44px;
+  font-weight: bold;
+  color: #0d1b2a;
+  margin-bottom: 5px;
+}
+.pricing-card small {
+  color: #888888;
+  font-size: 13px;
+}
+
+.featured h3 {
+  color: white;
+}
+.pricing-card hr {
+  margin: 25px 0;
+  border: none;
+  border-top: 1px sold #888888;
+}
+
+.pricing-card ul {
+  list-style: none;
+  margin-bottom: 35px;
+}
+
+.pricing-card ul li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 16px;
+  font-size: 16px;
+  color: #888888;
+  line-height: 1.5;
+}
+.pricing-card ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 6px;
+  height: 6px;
+  background: #2563eb;
+  border-radius: 50%;
+}
+.primary-btn {
+  width: 100%;
+  padding: 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.outline-btn {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid #2563eb;
+  background: white;
+  color: #2563eb;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.outline-dark {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid #111827;
+  background: white;
+  color: #111827;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
