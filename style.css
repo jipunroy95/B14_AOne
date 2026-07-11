@@ -221,7 +221,6 @@ nav {
 .featured hr {
   border-color: #888888;
 }
-
 .featured {
   background: #0d1b2a;
   color: white;
@@ -240,17 +239,16 @@ nav {
 .featured h3 {
   color: white;
 }
+
 .pricing-card hr {
   margin: 25px 0;
   border: none;
   border-top: 1px sold #888888;
 }
-
 .pricing-card ul {
   list-style: none;
   margin-bottom: 35px;
 }
-
 .pricing-card ul li {
   position: relative;
   padding-left: 18px;
@@ -305,7 +303,7 @@ nav {
   cursor: pointer;
   transition: 0.3s;
 }
-/*  FAQ Section */
+/*My Challenge  FAQ Section */
 .faq {
   padding: 100px 0;
   background: #ffffff;
@@ -316,7 +314,7 @@ nav {
   padding: 28px;
   margin-bottom: 25px;
   border-radius: 10px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 10px 25px #00000014;
   transition: 0.3s;
 }
 .faq-heading {
@@ -335,7 +333,7 @@ nav {
   padding: 28px;
   margin-bottom: 25px;
   border-radius: 10px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 10px 25px #00000014;
   transition: 0.3s;
 }
 .faq-container {
@@ -355,4 +353,54 @@ nav {
   color: #888888;
   font-size: 17px;
   line-height: 30px;
+}
+
+/* For Footer */
+.footer {
+  background: #0f172a;
+  padding: 45px 0 25px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+/* For Logo */
+.footer-logo img {
+  display: block;
+  width: 120px;
+}
+
+/* For Social Mdeia */
+.footer-social {
+  display: flex;
+  gap: 33px;
+}
+
+.footer hr {
+  border: none;
+  border-top: 1px solid #ffffff26;
+  margin-bottom: 20px;
+}
+.footer-social a i {
+  color: #2563eb;
+  font-size: 18px;
+}
+.footer-social a {
+  font-size: 15px;
+  align-items: center;
+  gap: 7px;
+  display: flex;
+  text-decoration: none;
+  color: #ffffff;
+  transition: 0.3s;
+}
+/* For Copyright */
+.footer-copy {
+  font-size: 15px;
+  text-align: center;
+  color: #ffffff;
 }
